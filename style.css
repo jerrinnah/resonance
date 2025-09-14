@@ -1,0 +1,21 @@
+.body {
+  background-color: D2CDC6;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  /* background: #d27979; */
+}
+
+.logo {
+  height: 26px;
+  width: 140px;
+}
+
+.nav-btns {
+  display: flex;
+  list-style-type: none;
+}
